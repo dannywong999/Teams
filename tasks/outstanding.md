@@ -21,27 +21,25 @@ Canonical live list of Architelier work. `@Cursor` instructs (drafts, replies, a
 
 ## Index
 
-Last refreshed: 2026-12-11 (weekday 08:00 America/Vancouver). Next ID: **T-140**. T-001 still open — `@Cursor` still covers this weekday refresh. Timer `weekday-outstanding-reconcile` expires 2026-12-18.
+Last refreshed: 2026-12-14 (weekday 08:00 America/Vancouver). Next ID: **T-140**. T-001 still open — `@Cursor` still covers this weekday refresh. Timer `weekday-outstanding-reconcile` expires 2026-12-18.
 
 | ID | Pri | Status | Next |
 | --- | --- | --- | --- |
-| T-107 | P1 | open | Peter **UNREAD**: pop by TCC this morning; CoV 9:50 MINK business licence |
-| T-108 | P1 | open | Terry: closers/latches at stairs or alt-sol; Luis to revise exterior |
-| T-057 | P1 | open | United Blvd: mezzanine needs alt-sol; Edward **UNREAD** city comments |
-| T-121 | P1 | open | Gary **UNREAD**: seal remaining 201-1055 Broadway revisions |
-| T-026 | P1 | open | Danny to Brad: DC315 / foam upon city approval; wait West Van |
-| T-003 | P1 | open | CoV cancelled **DP-2026-00681** (750 Pacific B105); reapply if they proceed |
+| T-135 | P1 | open | Ruth **UNREAD**: Unit 201 drawings today; Carlo: permit before Christmas |
+| T-026 | P1 | open | Brad **UNREAD**: Evolve fire spray repaired; wait West Van |
+| T-108 | P1 | open | On-site **Tue 15 Dec 13:00**; Dave **UNREAD** 3D / exterior |
+| T-107 | P1 | open | Peter **UNREAD**: design direction after Fri site visit |
+| T-057 | P1 | open | Inclined lift Q to Garaventa; mezzanine still needs alt-sol |
 | T-013 | P1 | open | Freeze vote failed; resubmit seals; E-1 still names Gurpreet; before Christmas |
 | T-034 | P1 | open | Danny chased Naoufal signed proposal + Mark report |
 | T-079 | P1 | open | Motoyo **UNREAD**: prefer 5'-11" opening + shutter; elevations next week |
-| T-135 | P1 | open | Ruth: update 501 Unit 201 code analysis (common-area notes) |
 | T-085 | P1 | open | Danny yes LV panels in non-GMP corridor; 32.5" dual-swing still |
 | T-104 | P1 | open | Avan: review ToL reply before he tells client feasible |
 | T-075 | P1 | open | Axiom completion cert still unanswered; Ehsan paid 24 Oct (no amounts) |
-| T-086 | P2 | open | Closeout docs sent Karen; walkthrough **Fri 11 Dec 10:00** |
-| T-006 | P2 | open | Dave sent Tanner 19-0172 arch/civil/landscape; Edward quote still |
+| T-006 | P2 | open | Asked Satwik BP fee (7160 152); Dave sent Tanner plans |
+| T-119 | P2 | open | Rose: COI through **17 Dec**; Unit 206 drawings sent 11 Dec |
+| T-065 | P2 | open | CB initialed 14 Dec; William sent structural for 3075 Murray |
 | T-045 | P2 | open | Asked Sabrina if Surrey has 185 175A hardcopies / timeline |
-| T-119 | P2 | open | Rose **UNREAD**: send Architelier COI (Wireless Way 206/208) |
 | T-058 | P2 | open | Danny 8 Dec stamped 125 Park revised set; wait Avan DP submit |
 | T-136 | P2 | open | Irene asked Mike for Noisy Monkeys licensing letter |
 | T-062 | P2 | open | Aaron sent Howard structural Sch B; wait city apply |
@@ -52,7 +50,6 @@ Last refreshed: 2026-12-11 (weekday 08:00 America/Vancouver). Next ID: **T-140**
 | T-009 | P2 | open | Next Aerojet weekly **Thu 17 Dec 15:00**; Jessica still on permit #s |
 | T-116 | P2 | open | One layer = temporary wall (drop 1 hr); wait Eugenie revise |
 | T-066 | P2 | open | Trip test passed 1 Dec; still shaft + Holy Shakes grease duct before Sch C |
-| T-065 | P2 | open | William: Murray field review #2; need photos / seismic / FA |
 | T-052 | P2 | open | Sch A/CB initialed + geotech on Drive; wait Juan |
 | T-043 | P2 | open | Demising wall to underside of roof deck; Site Report 5 in; wait city |
 | T-019 | P2 | open | Site Report 1 issued 25 Nov (framing / firestop OK); wait city |
@@ -90,6 +87,9 @@ Last refreshed: 2026-12-11 (weekday 08:00 America/Vancouver). Next ID: **T-140**
 | T-017 | P2 | open | Stop work lifted; Danny resent issued BP to Judy; contractor book inspections |
 | T-106 | P2 | open | Site report issued 4 Nov; wait JT book Surrey inspection |
 | T-001 | P2 | open | Create Grok Bot Outstanding |
+| T-121 | P3 | waiting | Danny 14 Dec: send sealed 201-1055 Broadway set back to city |
+| T-003 | P3 | waiting | CoV cancelled **DP-2026-00681**; wait client if they reapply |
+| T-086 | P3 | waiting | Walkthrough was **Fri 11 Dec**; wait remaining close-out / handover **21 Dec** |
 | T-129 | P3 | waiting | Melissa resubmitted Broadway **BP-2026-03121** to Allison; wait CoV |
 | T-138 | P3 | waiting | Site Report 1 sent Lucas 11 Dec; framing/firestop OK; wait drywall |
 | T-103 | P3 | waiting | Danny: IFP already sent Gary 4 Dec; wait submit (111 Albert) |
@@ -124,7 +124,7 @@ Last refreshed: 2026-12-11 (weekday 08:00 America/Vancouver). Next ID: **T-140**
 | T-074 | P3 | waiting | Renfrew demise CAD sent Nick 27 Oct; wait remaining close-out |
 | T-097 | P3 | waiting | Estimate **21149** sent Irene 1 Nov; wait White Rock reply |
 | T-105 | P3 | waiting | Danny 2 Nov chased Estimate **21128**; wait Natalie |
-| T-005 | P3 | waiting | Troy: hold off upload; no new Key Clinic mail through **Fri 11 Dec** |
+| T-005 | P3 | waiting | Troy: hold off upload; no new Key Clinic mail through **Mon 14 Dec** |
 | T-100 | P3 | waiting | Langley IUD clinic bid sent Jessica 19 Oct; wait reply; no amounts |
 | T-098 | P3 | waiting | Hope Lutheran **BP015088**: Larry completed permit; Kevin sent soft copies |
 | T-095 | P3 | waiting | CoV **BP-2024-00433** 1288 Napier **completed** / final inspection performed |
@@ -176,8 +176,8 @@ Last refreshed: 2026-12-11 (weekday 08:00 America/Vancouver). Next ID: **T-140**
 - Next: Closed. Danny 8 Sep asked Microsoft to close case **2608310010000403**. Microsoft 9 Sep sent a support-experience survey.
 
 ### T-003 — Change-of-use / 750 Pacific Blvd Unit B105
-- Status: open. Pri: P1.
-- Next: CoV 9 Dec cancelled **DP-2026-00681**. Samantha: outstanding docs not received by deadline. Reapply if they proceed. **No amounts.** Do not invent permit conclusions.
+- Status: waiting. Pri: P3.
+- Next: CoV 9 Dec cancelled **DP-2026-00681**. No new mail through **Mon 14 Dec**. Wait client if they reapply. **No amounts.** Do not invent permit conclusions.
 
 ### T-004 — 20501 Logan / Vulcan (City of Langley)
 - Status: waiting. Pri: P3.
@@ -185,11 +185,11 @@ Last refreshed: 2026-12-11 (weekday 08:00 America/Vancouver). Next ID: **T-140**
 
 ### T-005 — The Key Clinic / CF-2026-002887
 - Status: waiting. Pri: P3.
-- Next: Gurmukh uploaded updated files; SBA closed Mon–Tue. Danny: can upload after payment complete. Troy 19 Oct: hold off; should know more tomorrow/Tuesday about funds. No new Key Clinic Troy mail through **Fri 11 Dec**. Mailbox **CF-2026-002887**. Wait Troy. Do not log payments. Do not invent permit conclusions.
+- Next: Gurmukh uploaded updated files; SBA closed Mon–Tue. Danny: can upload after payment complete. Troy 19 Oct: hold off; should know more tomorrow/Tuesday about funds. No new Key Clinic Troy mail through **Mon 14 Dec**. Mailbox **CF-2026-002887**. Wait Troy. Do not log payments. Do not invent permit conclusions.
 
 ### T-006 — Farm-market list package (not 7128 Kerr; not 7953)
 - Status: open. Pri: P2.
-- Next: Dave 10 Dec sent Tanner current architectural, civil and landscape plans (**19-0172**). Edward quote still. **No amounts on this board.** Do not mix with T-008 or T-035.
+- Next: Danny 11 Dec asked Satwik for a BP fee (7160 152). Dave 10 Dec sent Tanner current architectural, civil and landscape plans (**19-0172**). **No amounts on this board.** Do not mix with T-008 or T-035.
 
 ### T-007 — Medcorp / invoice 22280
 - Status: done. Pri: P3.
@@ -268,7 +268,7 @@ Last refreshed: 2026-12-11 (weekday 08:00 America/Vancouver). Next ID: **T-140**
 
 ### T-026 — Evolve Design Build / Ehsan
 - Status: open. Pri: P1.
-- Next: Danny 10 Dec to Brad: closed-cell foam + DC315; concrete as 2 hr FRR; approved upon city approval. Wait West Van. Do not invent code conclusions. Separate from T-075 Matcon. **No amounts.**
+- Next: Brad 14 Dec **UNREAD**: Evolve fire spray repaired (PDF). Wait West Van. Do not invent code conclusions. Separate from T-075 Matcon. **No amounts.**
 
 ### T-027 — New Gen / Discovery
 - Status: waiting. Pri: P3.
@@ -392,7 +392,7 @@ Last refreshed: 2026-12-11 (weekday 08:00 America/Vancouver). Next ID: **T-140**
 
 ### T-057 — 1369 United Blvd / Coquitlam daycare TI
 - Status: open. Pri: P1.
-- Next: 10 Dec meeting: mezzanine less disruptive but needs city alt-sol. Edward **UNREAD**: resent city comments. Drive `2602 - 1369 United Boulevard (Daycare)`. Separate from T-014. Do not invent code conclusions. **No amounts.**
+- Next: Danny 11 Dec asked Barry/Edward whether an inclined lift is permitted to a 2nd-floor daycare. Mezzanine still needs city alt-sol. Drive `2602 - 1369 United Boulevard (Daycare)`. Separate from T-014. Do not invent code conclusions. **No amounts.**
 
 ### T-058 — 125 Park Road / DP26-0136
 - Status: open. Pri: P2.
@@ -424,7 +424,7 @@ Last refreshed: 2026-12-11 (weekday 08:00 America/Vancouver). Next ID: **T-140**
 
 ### T-065 — 3075 Murray St Unit 6 / Port Moody slab
 - Status: open. Pri: P2.
-- Next: William 2 Dec: field review #2 before releasing schedule. Danny: general + washroom photos, seismic schedules, FA verification. **BP007422**. Wait photos. Do not invent inspection conclusions.
+- Next: Danny 14 Dec initialed CBs. William sent structural-engineer docs. **BP007422**. Wait remaining field-review photos / FA if still needed. Do not invent inspection conclusions.
 
 ### T-066 — Chaiiwala / Granville Street
 - Status: open. Pri: P2.
@@ -507,8 +507,8 @@ Last refreshed: 2026-12-11 (weekday 08:00 America/Vancouver). Next ID: **T-140**
 - Next: Danny 2 Dec: yes, LV panels (~12") may go in the non-GMP corridor. Jerry 24 Nov dual-swing inside clear (~32.5") still. Do not invent code conclusions.
 
 ### T-086 — Dr. Eric B / Raincity Dental / 1438 Robson Unit 530
-- Status: open. Pri: P2.
-- Next: Closeout docs sent Karen 9 Dec. Walkthrough **Fri 11 Dec 10:00**. Handover **21 Dec**. Separate from T-038. Do not invent inspection conclusions.
+- Status: waiting. Pri: P3.
+- Next: Walkthrough was **Fri 11 Dec**. Closeout docs already sent Karen. Handover **21 Dec**. Separate from T-038. Do not invent inspection conclusions.
 
 ### T-087 — 401 W Georgia Street / DB-2025-02291 framing
 - Status: open. Pri: P2.
@@ -576,7 +576,7 @@ Last refreshed: 2026-12-11 (weekday 08:00 America/Vancouver). Next ID: **T-140**
 
 ### T-103 — Dr. David Lu / 111 Albert Street
 - Status: waiting. Pri: P3.
-- Next: Danny 10 Dec: already sent Gary 4 Dec with the rest. Wait submit. Drive `2603 - 121 Albert Street (David)`. Do not invent code conclusions.
+- Next: Schedule 4 sent Gary 11 Dec (111 Albert). Wait submit. Drive `2603 - 121 Albert Street (David)`. Do not invent code conclusions.
 
 ### T-104 — 21004 43 Avenue / ADU + indoor pool (Langley)
 - Status: open. Pri: P1.
@@ -592,11 +592,11 @@ Last refreshed: 2026-12-11 (weekday 08:00 America/Vancouver). Next ID: **T-140**
 
 ### T-107 — TCC site-wide liquor / VFS occupant-load layouts
 - Status: open. Pri: P1.
-- Next: Peter **UNREAD** 11 Dec: pop by whenever; CoV 9:50 reviewing MINK for business licence. Calendar TCC **Fri 11 Dec 09:00**. Separate from T-090 Crave Lonsdale. Do not invent occupancy conclusions.
+- Next: Site visit happened **Fri 11 Dec**. Peter **UNREAD**: thanks + design images (“thinking along these lines”). Separate from T-090 Crave Lonsdale. Do not invent occupancy conclusions.
 
 ### T-108 — 8111 MacPherson Avenue / field reviews
 - Status: open. Pri: P1.
-- Next: Terry 10 Dec: non-rated doors with closers/latches at each stair through the unrated FS floor, or an alt-sol. Dave looping Luis; exterior wood-accent markup. Separate from T-050. Do not invent construction conclusions. **No amounts.**
+- Next: On-site **Tue 15 Dec 13:00** (Luis / Dave). Dave **UNREAD** 3D + all-sides exterior. Terry: closers/latches at stairs or alt-sol. Separate from T-050. Do not invent construction conclusions. **No amounts.**
 
 ### T-109 — Aarc West / 5671 Production Way Langley
 - Status: waiting. Pri: P3.
@@ -640,15 +640,15 @@ Last refreshed: 2026-12-11 (weekday 08:00 America/Vancouver). Next ID: **T-140**
 
 ### T-119 — 13880 Wireless Way Units 206 & 208 / Prosperous Square
 - Status: open. Pri: P2.
-- Next: Rose 8 Dec **UNREAD**: send Architelier current COI. Sealed set already sent 25 Nov. Separate from T-087 Zayo and T-138 Doe Coffee. **No amounts.** Do not invent permit conclusions.
+- Next: Rose 11 Dec: COI on file through **17 Dec**; asked to seal revised Unit 206. Danny sent drawings; she thanks. Separate from T-087 Zayo and T-138 Doe Coffee. **No amounts.** Do not invent permit conclusions.
 
 ### T-120 — RSL racking permit / 8028 North Fraser Way
 - Status: open. Pri: P2.
 - Next: James was to call **Thu**. Min: P&B can stamp if racking layout/load unchanged. Wait James / Trimet drawings. Separate from skipped 7481 North Fraser Way. **No amounts.** Do not invent permit conclusions.
 
 ### T-121 — 201-1055 Broadway / Chris Low
-- Status: open. Pri: P1.
-- Next: Gary 9 Dec **UNREAD**: edit remaining items and send a sealed set. Yadhwinder already replied on some. Separate from T-062 Bentall 1055 Dunsmuir. **No amounts.** Do not invent permit conclusions.
+- Status: waiting. Pri: P3.
+- Next: Danny 14 Dec: send the sealed set back to the city. Wait Gary / CoV. Separate from T-062 Bentall 1055 Dunsmuir. **No amounts.** Do not invent permit conclusions.
 
 ### T-122 — 109-1568 W 75th / fire-rated paint
 - Status: open. Pri: P2.
@@ -704,7 +704,7 @@ Last refreshed: 2026-12-11 (weekday 08:00 America/Vancouver). Next ID: **T-140**
 
 ### T-135 — 501 Unit 201 / Janks Design
 - Status: open. Pri: P1.
-- Next: Ruth 30 Nov: Carlo resubmission for Unit 201 only — update code analysis for last-round city common-area notes; some calculations incorrect. Danny sent a set. Separate from T-014 501 Nelson. **No amounts.** Do not invent permit conclusions.
+- Next: Ruth **UNREAD** 14 Dec: more Unit 201 comments; Liz first thing today. Carlo: drawings 14 Dec for permit before Christmas. Danny replied on occupant load. Separate from T-014 501 Nelson. **No amounts.** Do not invent permit conclusions.
 
 ### T-136 — Noisy Monkeys Daycare / Langley
 - Status: open. Pri: P2.
