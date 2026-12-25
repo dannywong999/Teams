@@ -21,11 +21,10 @@ Canonical live list of Architelier work. `@Cursor` instructs (drafts, replies, a
 
 ## Index
 
-Last refreshed: 2026-12-24 (weekday 08:00 America/Vancouver). Next ID: **T-142**. T-001 still open — `@Cursor` still covers this weekday refresh. Timer `weekday-outstanding-reconcile` expires 2026-12-30.
+Last refreshed: 2026-12-25 (weekday 08:00 America/Vancouver). Next ID: **T-142**. T-001 still open — `@Cursor` still covers this weekday refresh. Timer `weekday-outstanding-reconcile` expires 2026-12-30.
 
 | ID | Pri | Status | Next |
 | --- | --- | --- | --- |
-| T-013 | P1 | open | Rion **UNREAD**: Edward review Voltas; wait corrected set to reseal |
 | T-140 | P1 | open | Edward **UNREAD**: sign 820 Henderson as-built measuring agreement |
 | T-057 | P1 | open | Follow after **Fri 18 Dec** city permit meeting (Justin Gock) |
 | T-034 | P1 | open | Danny chased Naoufal signed proposal + Mark report |
@@ -39,7 +38,7 @@ Last refreshed: 2026-12-24 (weekday 08:00 America/Vancouver). Next ID: **T-142**
 | T-107 | P2 | open | Follow TCC design after **Fri 11 Dec** site visit |
 | T-009 | P2 | open | Danny sent Aerojet option Fri; Jessica still on permit #s |
 | T-119 | P2 | open | Rose: COI through **17 Dec**; Unit 206 drawings sent 11 Dec |
-| T-108 | P2 | open | Dave **UNREAD** ISO board; wait remaining D-list photos |
+| T-108 | P2 | open | Danny OK dense board; wait remaining D-list / inspections |
 | T-065 | P2 | open | CB initialed 14 Dec; William sent structural for 3075 Murray |
 | T-052 | P2 | open | One BP package per building; Gurmukh will separate Weisbrod |
 | T-045 | P2 | open | Asked Sabrina if Surrey has 185 175A hardcopies / timeline |
@@ -87,6 +86,7 @@ Last refreshed: 2026-12-24 (weekday 08:00 America/Vancouver). Next ID: **T-142**
 | T-106 | P2 | open | Site report issued 4 Nov; wait JT book Surrey inspection |
 | T-001 | P2 | open | Create Grok Bot Outstanding |
 | T-141 | P3 | waiting | Estimate **21170** sent Melissa/Toby (Muji Richmond Centre TI); wait reply |
+| T-013 | P3 | waiting | Sealed 261224-A in; Rion to submit **BLD26-01369** |
 | T-090 | P3 | waiting | Site Report 2 sent Jennifer 23 Dec; wait remaining / city |
 | T-136 | P3 | waiting | Adam uploading Sch A+B; wait other engineers’ schedules |
 | T-135 | P3 | waiting | Re-IFP stamped; Carlo reuploaded Unit 201 to Coquitlam |
@@ -94,7 +94,7 @@ Last refreshed: 2026-12-24 (weekday 08:00 America/Vancouver). Next ID: **T-142**
 | T-121 | P3 | waiting | Danny 16 Dec resent sealed 201-1055 Broadway revisions; wait city |
 | T-003 | P3 | waiting | CoV cancelled **DP-2026-00681**; wait client if they reapply |
 | T-086 | P3 | waiting | Walkthrough was **Fri 11 Dec**; handover was **21 Dec**; wait remaining close-out |
-| T-129 | P3 | waiting | Melissa resubmitted Broadway **BP-2026-03121** to Allison; wait CoV |
+| T-129 | P3 | waiting | CoV **BP-2026-03121** accepted / in review; check mid-Feb |
 | T-138 | P3 | waiting | Site Report 1 sent Lucas 11 Dec; framing/firestop OK; wait drywall |
 | T-103 | P3 | waiting | Gary received 111 Albert engineering drawings; wait submit |
 | T-139 | P3 | waiting | Danny: washroom under permit; rest generally not; wait Nick |
@@ -126,7 +126,7 @@ Last refreshed: 2026-12-24 (weekday 08:00 America/Vancouver). Next ID: **T-142**
 | T-074 | P3 | waiting | Renfrew demise CAD sent Nick 27 Oct; wait remaining close-out |
 | T-097 | P3 | waiting | Estimate **21149** sent Irene 1 Nov; wait White Rock reply |
 | T-105 | P3 | waiting | Danny 2 Nov chased Estimate **21128**; wait Natalie |
-| T-005 | P3 | waiting | Troy: hold off upload; no new Key Clinic mail through **Thu 24 Dec** |
+| T-005 | P3 | waiting | Troy: hold off upload; no new Key Clinic mail through **Fri 25 Dec** |
 | T-100 | P3 | waiting | Langley IUD clinic bid sent Jessica 19 Oct; wait reply; no amounts |
 | T-098 | P3 | waiting | Hope Lutheran **BP015088**: Larry completed permit; Kevin sent soft copies |
 | T-095 | P3 | waiting | CoV **BP-2024-00433** 1288 Napier **completed** / final inspection performed |
@@ -187,7 +187,7 @@ Last refreshed: 2026-12-24 (weekday 08:00 America/Vancouver). Next ID: **T-142**
 
 ### T-005 — The Key Clinic / CF-2026-002887
 - Status: waiting. Pri: P3.
-- Next: Gurmukh uploaded updated files; SBA closed Mon–Tue. Danny: can upload after payment complete. Troy 19 Oct: hold off; should know more tomorrow/Tuesday about funds. No new Key Clinic Troy mail through **Thu 24 Dec**. Mailbox **CF-2026-002887**. Wait Troy. Do not log payments. Do not invent permit conclusions.
+- Next: Gurmukh uploaded updated files; SBA closed Mon–Tue. Danny: can upload after payment complete. Troy 19 Oct: hold off; should know more tomorrow/Tuesday about funds. No new Key Clinic Troy mail through **Fri 25 Dec**. Mailbox **CF-2026-002887**. Wait Troy. Do not log payments. Do not invent permit conclusions.
 
 ### T-006 — Farm-market list package (not 7128 Kerr; not 7953)
 - Status: open. Pri: P2.
@@ -217,8 +217,8 @@ Last refreshed: 2026-12-24 (weekday 08:00 America/Vancouver). Next ID: **T-142**
 - Next: Wait City of Burnaby.
 
 ### T-013 — 5514 Smith Avenue Unit 6
-- Status: open. Pri: P1.
-- Next: Rion **UNREAD**: Edward review Voltas PL/EL/ME. Wait corrected architectural set to reseal. Do not use 261222-A. Do not invent code conclusions. **No amounts.**
+- Status: waiting. Pri: P3.
+- Next: Edward: sealed 261224-A complete. Rion to submit **BLD26-01369** and send city confirmation. Do not invent code conclusions. **No amounts.**
 
 ### T-014 — Coquitlam additional dwelling unit / 501 Nelson
 - Status: waiting. Pri: P3.
@@ -598,7 +598,7 @@ Last refreshed: 2026-12-24 (weekday 08:00 America/Vancouver). Next ID: **T-142**
 
 ### T-108 — 8111 MacPherson Avenue / field reviews
 - Status: open. Pri: P2.
-- Next: Danny 17 Dec: reports are standard practice. Wait remaining D-list / roof insulation photos. Site was **Tue 15 Dec**. Separate from T-050. Do not invent construction conclusions. **No amounts.**
+- Next: Danny 24 Dec: dense board looks good. Wait remaining D-list / inspections. Separate from T-050. Do not invent construction conclusions. **No amounts.**
 
 ### T-109 — Aarc West / 5671 Production Way Langley
 - Status: waiting. Pri: P3.
@@ -682,7 +682,7 @@ Last refreshed: 2026-12-24 (weekday 08:00 America/Vancouver). Next ID: **T-142**
 
 ### T-129 — 604 W Broadway #300 / Ark & Mason
 - Status: waiting. Pri: P3.
-- Next: Melissa 3 Dec resubmitted intake responses to Allison (**BP-2026-03121**). Owner on Sch A is **1042229 B.C. Ltd.** Wait CoV. Separate from T-079 Muji Coquitlam and T-117 Grace Fertility. **No amounts.** Do not invent permit conclusions.
+- Next: CoV 24 Dec: **BP-2026-03121** application accepted / in review. Allison: check mid-February if no word. Separate from T-079 Muji Coquitlam and T-117 Grace Fertility. **No amounts.** Do not invent permit conclusions.
 
 ### T-130 — Pacific Pilotage / 1130 W Pender 8th floor
 - Status: waiting. Pri: P3.
