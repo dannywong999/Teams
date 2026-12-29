@@ -21,15 +21,16 @@ Canonical live list of Architelier work. `@Cursor` instructs (drafts, replies, a
 
 ## Index
 
-Last refreshed: 2026-12-28 (weekday 08:00 America/Vancouver). Next ID: **T-143**. T-001 still open — `@Cursor` still covers this weekday refresh. Timer `weekday-outstanding-reconcile` expires 2026-12-30.
+Last refreshed: 2026-12-29 (weekday 08:00 America/Vancouver). Next ID: **T-143**. T-001 still open — `@Cursor` still covers this weekday refresh. Timer `weekday-outstanding-reconcile` expires 2026-12-30.
 
 | ID | Pri | Status | Next |
 | --- | --- | --- | --- |
-| T-140 | P1 | open | Edward **UNREAD**: sign 820 Henderson as-built measuring agreement |
+| T-140 | P1 | open | Edward **UNREAD**: sign 820 Henderson as-built measuring agreement (28 Dec) |
 | T-057 | P1 | open | Follow after **Fri 18 Dec** city permit meeting (Justin Gock) |
 | T-034 | P1 | open | Danny chased Naoufal signed proposal + Mark report |
 | T-104 | P1 | open | Avan: review ToL reply before he tells client feasible |
 | T-075 | P1 | open | Axiom completion cert still unanswered; Ehsan paid 24 Oct (no amounts) |
+| T-142 | P2 | open | Alex: Allied REIT; write 1490 E Georgia fee proposal |
 | T-085 | P2 | open | Dual-swing 32.5" not compliant; wait Fusion revise |
 | T-077 | P2 | open | Langford EM inspect was **Mon 21 Dec**; wait result / photos |
 | T-079 | P2 | open | Melissa sent updated Coquitlam plan after Motoyo comments |
@@ -41,7 +42,7 @@ Last refreshed: 2026-12-28 (weekday 08:00 America/Vancouver). Next ID: **T-143**
 | T-108 | P2 | open | Danny OK dense board; wait remaining D-list / inspections |
 | T-065 | P2 | open | CB initialed 14 Dec; William sent structural for 3075 Murray |
 | T-052 | P2 | open | One BP package per building; Gurmukh will separate Weisbrod |
-| T-045 | P2 | open | Asked Sabrina if Surrey has 185 175A hardcopies / timeline |
+| T-045 | P2 | open | Protek 28 Dec asked Sabrina for 185 175A BP approval |
 | T-058 | P2 | open | Danny 8 Dec stamped 125 Park revised set; wait Avan DP submit |
 | T-062 | P2 | open | Aaron sent Howard structural Sch B; wait city apply |
 | T-122 | P2 | open | Site Report 1 sent Greg 7 Dec; wait corrective work / recall |
@@ -85,7 +86,6 @@ Last refreshed: 2026-12-28 (weekday 08:00 America/Vancouver). Next ID: **T-143**
 | T-017 | P2 | open | Stop work lifted; Danny resent issued BP to Judy; contractor book inspections |
 | T-106 | P2 | open | Site report issued 4 Nov; wait JT book Surrey inspection |
 | T-001 | P2 | open | Create Grok Bot Outstanding |
-| T-142 | P3 | waiting | 1490 E Georgia fee proposal; wait Alex after holidays |
 | T-141 | P3 | waiting | Estimate **21170** sent Melissa/Toby (Muji Richmond Centre TI); wait reply |
 | T-013 | P3 | waiting | Burnaby received **BLD26-01640**; wait city |
 | T-090 | P3 | waiting | Sealed Sch CA+CB sent Jennifer 26 Dec; wait remaining / city |
@@ -127,7 +127,7 @@ Last refreshed: 2026-12-28 (weekday 08:00 America/Vancouver). Next ID: **T-143**
 | T-074 | P3 | waiting | Renfrew demise CAD sent Nick 27 Oct; wait remaining close-out |
 | T-097 | P3 | waiting | Estimate **21149** sent Irene 1 Nov; wait White Rock reply |
 | T-105 | P3 | waiting | Danny 2 Nov chased Estimate **21128**; wait Natalie |
-| T-005 | P3 | waiting | Troy: hold off upload; no new Key Clinic mail through **Mon 28 Dec** |
+| T-005 | P3 | waiting | Troy: hold off upload; no new Key Clinic mail through **Tue 29 Dec** |
 | T-100 | P3 | waiting | Langley IUD clinic bid sent Jessica 19 Oct; wait reply; no amounts |
 | T-098 | P3 | waiting | Hope Lutheran **BP015088**: Larry completed permit; Kevin sent soft copies |
 | T-095 | P3 | waiting | CoV **BP-2024-00433** 1288 Napier **completed** / final inspection performed |
@@ -188,7 +188,7 @@ Last refreshed: 2026-12-28 (weekday 08:00 America/Vancouver). Next ID: **T-143**
 
 ### T-005 — The Key Clinic / CF-2026-002887
 - Status: waiting. Pri: P3.
-- Next: Gurmukh uploaded updated files; SBA closed Mon–Tue. Danny: can upload after payment complete. Troy 19 Oct: hold off; should know more tomorrow/Tuesday about funds. No new Key Clinic Troy mail through **Mon 28 Dec**. Mailbox **CF-2026-002887**. Wait Troy. Do not log payments. Do not invent permit conclusions.
+- Next: Gurmukh uploaded updated files; SBA closed Mon–Tue. Danny: can upload after payment complete. Troy 19 Oct: hold off; should know more tomorrow/Tuesday about funds. No new Key Clinic Troy mail through **Tue 29 Dec**. Mailbox **CF-2026-002887**. Wait Troy. Do not log payments. Do not invent permit conclusions.
 
 ### T-006 — Farm-market list package (not 7128 Kerr; not 7953)
 - Status: open. Pri: P2.
@@ -347,7 +347,7 @@ Last refreshed: 2026-12-28 (weekday 08:00 America/Vancouver). Next ID: **T-143**
 
 ### T-045 — 185 175A Street daycare
 - Status: open. Pri: P2.
-- Next: Danny 9 Dec asked Sabrina if Surrey has the engineer hardcopies and a review timeline (**BP#25-119428**). Landscape inspection already requested. Do not invent permit conclusions.
+- Next: Protek 28 Dec asked Sabrina when **BP#25-119428** approval after Dec 04 copies. Wait Sabrina. Do not invent permit conclusions.
 
 ### T-046 — Muji Mayfair fire extinguishers
 - Status: open. Pri: P2.
@@ -727,12 +727,12 @@ Last refreshed: 2026-12-28 (weekday 08:00 America/Vancouver). Next ID: **T-143**
 
 ### T-140 — 820 Henderson Ave / Westcan
 - Status: open. Pri: P1.
-- Next: Edward **UNREAD**: sign as-built measuring agreement (261207). Link until **7 Jan**. **No amounts.** Do not invent permit conclusions.
+- Next: Edward **UNREAD** 28 Dec: sign as-built measuring agreement (261207). Link until **7 Jan**. Drawings in progress. **No amounts.** Do not invent permit conclusions.
 
 ### T-141 — Muji Richmond Centre TI
 - Status: waiting. Pri: P3.
 - Next: Estimate **21170** sent Melissa and Toby 17–18 Dec. Landlord demos; Architelier TI / permit / build-out. Wait reply. Separate from T-079 Coquitlam and T-046 Mayfair. **No amounts.** Do not invent permit conclusions.
 
 ### T-142 — 1490 E Georgia St / Dulex
-- Status: waiting. Pri: P3.
-- Next: Alex asked for a fee proposal (feasibility / DP / BP). Danny 26 Dec asked who referred. Alex OOO until **4 Jan**. **No amounts.** Do not invent permit conclusions.
+- Status: open. Pri: P2.
+- Next: Alex **UNREAD** 28 Dec: saw Danny on an Allied REIT drawing. Write fee proposal (feasibility / DP / BP). **No amounts.** Do not invent permit conclusions.
