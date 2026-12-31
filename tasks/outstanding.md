@@ -21,7 +21,7 @@ Canonical live list of Architelier work. `@Cursor` instructs (drafts, replies, a
 
 ## Index
 
-Last refreshed: 2026-12-30 (weekday 08:00 America/Vancouver). Next ID: **T-143**. T-001 still open — `@Cursor` still covers this weekday refresh. Timer `weekday-outstanding-reconcile` expires 2027-01-05.
+Last refreshed: 2026-12-31 (weekday 08:00 America/Vancouver). Next ID: **T-143**. T-001 still open — `@Cursor` still covers this weekday refresh. Timer `weekday-outstanding-reconcile` expires 2027-01-05.
 
 | ID | Pri | Status | Next |
 | --- | --- | --- | --- |
@@ -29,7 +29,7 @@ Last refreshed: 2026-12-30 (weekday 08:00 America/Vancouver). Next ID: **T-143**
 | T-034 | P1 | open | Danny chased Naoufal signed proposal + Mark report |
 | T-104 | P1 | open | Avan: review ToL reply before he tells client feasible |
 | T-075 | P1 | open | Axiom completion cert still unanswered; Ehsan paid 24 Oct (no amounts) |
-| T-140 | P2 | open | Signed 261207; floor plan this week |
+| T-140 | P2 | open | Edward sent draft floor plan (door marked 830); review comments |
 | T-142 | P2 | open | Alex: Allied REIT; write 1490 E Georgia fee proposal |
 | T-085 | P2 | open | Dual-swing 32.5" not compliant; wait Fusion revise |
 | T-077 | P2 | open | Langford EM inspect was **Mon 21 Dec**; wait result / photos |
@@ -39,13 +39,13 @@ Last refreshed: 2026-12-30 (weekday 08:00 America/Vancouver). Next ID: **T-143**
 | T-107 | P2 | open | Follow TCC design after **Fri 11 Dec** site visit |
 | T-009 | P2 | open | Danny sent Aerojet option Fri; Jessica still on permit #s |
 | T-119 | P2 | open | Rose: COI through **17 Dec**; Unit 206 drawings sent 11 Dec |
-| T-108 | P2 | open | Danny OK dense board; wait remaining D-list / inspections |
+| T-108 | P2 | open | Danny OK rooftop drains + Tyvak; wait remaining D-list |
 | T-065 | P2 | open | CB initialed 14 Dec; William sent structural for 3075 Murray |
 | T-052 | P2 | open | One BP package per building; Gurmukh will separate Weisbrod |
 | T-045 | P2 | open | Protek 28 Dec asked Sabrina for 185 175A BP approval |
 | T-058 | P2 | open | Danny 8 Dec stamped 125 Park revised set; wait Avan DP submit |
 | T-062 | P2 | open | Aaron sent Howard structural Sch B; wait city apply |
-| T-122 | P2 | open | Site Report 1 sent Greg 7 Dec; wait corrective work / recall |
+| T-122 | P2 | open | Danny sent Farzad revised Level 3 vestibule; wait alt-sol |
 | T-133 | P2 | open | Gilmore now Keegan Bassler (VPAC); review IFC before January remobilize |
 | T-081 | P2 | open | Danny OK raised-floor assembly; wait Iman / AquaVolt |
 | T-018 | P2 | open | Danny 9 Dec answered Tayah Kamloops site Qs; wait cladding budget |
@@ -127,7 +127,7 @@ Last refreshed: 2026-12-30 (weekday 08:00 America/Vancouver). Next ID: **T-143**
 | T-074 | P3 | waiting | Renfrew demise CAD sent Nick 27 Oct; wait remaining close-out |
 | T-097 | P3 | waiting | Estimate **21149** sent Irene 1 Nov; wait White Rock reply |
 | T-105 | P3 | waiting | Danny 2 Nov chased Estimate **21128**; wait Natalie |
-| T-005 | P3 | waiting | Troy: hold off upload; no new Key Clinic mail through **Wed 30 Dec** |
+| T-005 | P3 | waiting | Troy: hold off upload; no new Key Clinic mail through **Thu 31 Dec** |
 | T-100 | P3 | waiting | Langley IUD clinic bid sent Jessica 19 Oct; wait reply; no amounts |
 | T-098 | P3 | waiting | Hope Lutheran **BP015088**: Larry completed permit; Kevin sent soft copies |
 | T-095 | P3 | waiting | CoV **BP-2024-00433** 1288 Napier **completed** / final inspection performed |
@@ -188,7 +188,7 @@ Last refreshed: 2026-12-30 (weekday 08:00 America/Vancouver). Next ID: **T-143**
 
 ### T-005 — The Key Clinic / CF-2026-002887
 - Status: waiting. Pri: P3.
-- Next: Gurmukh uploaded updated files; SBA closed Mon–Tue. Danny: can upload after payment complete. Troy 19 Oct: hold off; should know more tomorrow/Tuesday about funds. No new Key Clinic Troy mail through **Wed 30 Dec**. Mailbox **CF-2026-002887**. Wait Troy. Do not log payments. Do not invent permit conclusions.
+- Next: Gurmukh uploaded updated files; SBA closed Mon–Tue. Danny: can upload after payment complete. Troy 19 Oct: hold off; should know more tomorrow/Tuesday about funds. No new Key Clinic Troy mail through **Thu 31 Dec**. Mailbox **CF-2026-002887**. Wait Troy. Do not log payments. Do not invent permit conclusions.
 
 ### T-006 — Farm-market list package (not 7128 Kerr; not 7953)
 - Status: open. Pri: P2.
@@ -599,7 +599,7 @@ Last refreshed: 2026-12-30 (weekday 08:00 America/Vancouver). Next ID: **T-143**
 
 ### T-108 — 8111 MacPherson Avenue / field reviews
 - Status: open. Pri: P2.
-- Next: Danny 24 Dec: dense board looks good. Wait remaining D-list / inspections. Separate from T-050. Do not invent construction conclusions. **No amounts.**
+- Next: Danny 31 Dec: rooftop drains approved; Tyvak or similar OK (shed water, not a vapour barrier). Wait remaining D-list / inspections. Separate from T-050. Do not invent construction conclusions. **No amounts.**
 
 ### T-109 — Aarc West / 5671 Production Way Langley
 - Status: waiting. Pri: P3.
@@ -655,7 +655,7 @@ Last refreshed: 2026-12-30 (weekday 08:00 America/Vancouver). Next ID: **T-143**
 
 ### T-122 — 109-1568 W 75th / fire-rated paint
 - Status: open. Pri: P2.
-- Next: Danny 7 Dec sent Site Report 1 (visit 26 Nov) to Gregory. CoV **BP-2025-02283** P3 Framing **Failed**. Wait corrective work / recall. Do not invent fire-rating conclusions. **No amounts.**
+- Next: Danny 31 Dec sent Farzad revised Level 3 (corridor → 1-hr vestibule; **AL-2025-00114** / **BP-2025-02283**). Wait alt-sol revise. Do not invent fire-rating conclusions. **No amounts.**
 
 ### T-123 — Hausseform Vancouver / 25170 Schedule B
 - Status: waiting. Pri: P3.
@@ -727,7 +727,7 @@ Last refreshed: 2026-12-30 (weekday 08:00 America/Vancouver). Next ID: **T-143**
 
 ### T-140 — 820 Henderson Ave / Westcan
 - Status: open. Pri: P2.
-- Next: Signed as-built measuring agreement (261207). Floor plan this week. **No amounts.** Do not invent permit conclusions.
+- Next: Edward sent draft floor plan (door marked 830; job is 820). Review comments. **No amounts.** Do not invent permit conclusions.
 
 ### T-141 — Muji Richmond Centre TI
 - Status: waiting. Pri: P3.
