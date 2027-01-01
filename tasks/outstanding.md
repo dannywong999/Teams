@@ -21,7 +21,7 @@ Canonical live list of Architelier work. `@Cursor` instructs (drafts, replies, a
 
 ## Index
 
-Last refreshed: 2026-12-31 (weekday 08:00 America/Vancouver). Next ID: **T-143**. T-001 still open — `@Cursor` still covers this weekday refresh. Timer `weekday-outstanding-reconcile` expires 2027-01-05.
+Last refreshed: 2027-01-01 (weekday 08:00 America/Vancouver). Next ID: **T-143**. T-001 still open — `@Cursor` still covers this weekday refresh. Timer `weekday-outstanding-reconcile` expires 2027-01-05.
 
 | ID | Pri | Status | Next |
 | --- | --- | --- | --- |
@@ -29,7 +29,7 @@ Last refreshed: 2026-12-31 (weekday 08:00 America/Vancouver). Next ID: **T-143**
 | T-034 | P1 | open | Danny chased Naoufal signed proposal + Mark report |
 | T-104 | P1 | open | Avan: review ToL reply before he tells client feasible |
 | T-075 | P1 | open | Axiom completion cert still unanswered; Ehsan paid 24 Oct (no amounts) |
-| T-140 | P2 | open | Edward sent draft floor plan (door marked 830); review comments |
+| T-140 | P2 | open | Draft floor plan sent Raj/Prit; wait comments |
 | T-142 | P2 | open | Alex: Allied REIT; write 1490 E Georgia fee proposal |
 | T-085 | P2 | open | Dual-swing 32.5" not compliant; wait Fusion revise |
 | T-077 | P2 | open | Langford EM inspect was **Mon 21 Dec**; wait result / photos |
@@ -127,7 +127,7 @@ Last refreshed: 2026-12-31 (weekday 08:00 America/Vancouver). Next ID: **T-143**
 | T-074 | P3 | waiting | Renfrew demise CAD sent Nick 27 Oct; wait remaining close-out |
 | T-097 | P3 | waiting | Estimate **21149** sent Irene 1 Nov; wait White Rock reply |
 | T-105 | P3 | waiting | Danny 2 Nov chased Estimate **21128**; wait Natalie |
-| T-005 | P3 | waiting | Troy: hold off upload; no new Key Clinic mail through **Thu 31 Dec** |
+| T-005 | P3 | waiting | Troy: hold off upload; no new Key Clinic mail through **Fri 1 Jan** |
 | T-100 | P3 | waiting | Langley IUD clinic bid sent Jessica 19 Oct; wait reply; no amounts |
 | T-098 | P3 | waiting | Hope Lutheran **BP015088**: Larry completed permit; Kevin sent soft copies |
 | T-095 | P3 | waiting | CoV **BP-2024-00433** 1288 Napier **completed** / final inspection performed |
@@ -188,7 +188,7 @@ Last refreshed: 2026-12-31 (weekday 08:00 America/Vancouver). Next ID: **T-143**
 
 ### T-005 — The Key Clinic / CF-2026-002887
 - Status: waiting. Pri: P3.
-- Next: Gurmukh uploaded updated files; SBA closed Mon–Tue. Danny: can upload after payment complete. Troy 19 Oct: hold off; should know more tomorrow/Tuesday about funds. No new Key Clinic Troy mail through **Thu 31 Dec**. Mailbox **CF-2026-002887**. Wait Troy. Do not log payments. Do not invent permit conclusions.
+- Next: Gurmukh uploaded updated files; SBA closed Mon–Tue. Danny: can upload after payment complete. Troy 19 Oct: hold off; should know more tomorrow/Tuesday about funds. No new Key Clinic Troy mail through **Fri 1 Jan**. Mailbox **CF-2026-002887**. Wait Troy. Do not log payments. Do not invent permit conclusions.
 
 ### T-006 — Farm-market list package (not 7128 Kerr; not 7953)
 - Status: open. Pri: P2.
@@ -727,7 +727,7 @@ Last refreshed: 2026-12-31 (weekday 08:00 America/Vancouver). Next ID: **T-143**
 
 ### T-140 — 820 Henderson Ave / Westcan
 - Status: open. Pri: P2.
-- Next: Edward sent draft floor plan (door marked 830; job is 820). Review comments. **No amounts.** Do not invent permit conclusions.
+- Next: Danny 31 Dec sent draft floor plan to Raj/Prit (door marked 830; job is 820). Wait comments. **No amounts.** Do not invent permit conclusions.
 
 ### T-141 — Muji Richmond Centre TI
 - Status: waiting. Pri: P3.
